@@ -28,8 +28,8 @@
     {
       "title": "Broth",
       "items": [
-        "4 cups Kirkland tonkotsu ramen broth",
-        "1-2 cups Ocean's Halo ramen broth (optional)",
+        "1 box Kirkland tonkotsu ramen broth",
+        "1-2 cups of another type of ramen broth (optional, mellows out the tonkotsu flavor)",
         "1-2 cloves garlic, finely grated",
         "1 tsp grated ginger (or 1/8 tsp ground ginger)",
         "Pork braising liquid, to taste",
@@ -38,19 +38,19 @@
       ]
     },
     {
-      "title": "Garnish",
+      "title": "Garnish (all optional)",
       "items": [
-        "Sliced bamboo shoots",
-        "1/2 cup water",
-        "1 Tbsp soy sauce",
-        "1 Tbsp mirin",
-        "1/2 tsp sesame oil",
-        "Small pinch of sugar",
+        "pork braising liquid",
+        "corn",
+        "fresh bean sprouts",
         "Green onions, chopped",
-        "Ocean's Halo seaweed",
         "Sesame seeds",
         "Sesame oil, for drizzling",
-        "Chili oil or chili crisp (optional)"
+        "Chili oil, sriracha, or some other form of spice",
+        "Nori (seaweed)",
+        "Sliced bamboo shoots",
+        "fish cake (narutomaki)",
+        "mushrooms (shiitake, enoki, etc.)"
       ]
     },
     {
@@ -79,31 +79,24 @@
         "Pressure cook on High for 60 minutes, then natural release for 20 minutes. Release whatever pressure remains.",
         "Poke the pork with a fork. You want it very tender, but still sliceable. If it's still tough, pressure cook on High for another 15-20 minutes, then natural release for another 10 minutes.",
         "Take the pork out (don't shred it) and let it rest for 15-20 minutes.",
-        "Remove the bone and slice the meat into about 1/4-inch slices. If some sections fall apart, those pieces can go into the ramen too.",
-        "Heat a dry skillet over medium-high heat. Brown several slices at a time for 30-60 seconds per side, until the edges caramelize. You can brush them with a little strained braising liquid before searing.",
-        "Strain the garlic, ginger and green onion out of the braising liquid and save it. It's very salty and concentrated, so don't use it as the broth."
+        "Remove the bone and slice the meat into about 1/4-inch slices.",
+        "*Save the braising liquid!* It's very salty and concentrated, and makes a great garnish for the broth.",
+        "OPTIONAL: Heat a dry skillet over medium-high heat. Brown several slices at a time for 30-60 seconds per side, until the edges caramelize. You can brush them with a little strained braising liquid before searing."
       ]
     },
     {
       "title": "Broth",
       "items": [
-        "Heat the tonkotsu broth (and the Ocean's Halo broth, if using) in a saucepan with the garlic, ginger and mirin.",
+        "Heat the ramen broth(s) in a saucepan with the garlic, ginger and mirin.",
         "Simmer gently for about 10 minutes.",
         "Add braising liquid to taste, or leave it out and let each person add their own at the table.",
         "Taste it before adding any soy sauce. You want it rich, salty, savory and porky, but not overwhelmingly salty."
       ]
     },
     {
-      "title": "Garnish",
-      "items": [
-        "Drain the bamboo shoots and put them in a small pan with the water, soy sauce, mirin, sesame oil and sugar.",
-        "Simmer for 5-10 minutes."
-      ]
-    },
-    {
       "title": "Noodles",
       "items": [
-        "Boil the noodles separately according to the package directions; don't cook them in the broth. Fresh ramen noodles may only take 1-2 minutes.",
+        "Boil the noodles separately according to the package directions; don't cook them in the broth! Fresh ramen noodles may only take 1-2 minutes.",
         "Drain them very well."
       ]
     },
@@ -112,24 +105,20 @@
       "items": [
         "Put hot broth into the bowl first.",
         "Add the cooked noodles.",
-        "Arrange 2-3 slices of chashu, half an egg, the bamboo shoots, green onion and a small piece of seaweed on top. Stand the seaweed vertically against the side of the bowl rather than floating it in the middle.",
-        "Add sesame seeds, a few drops of sesame oil, and chili oil or chili crisp if you like heat."
+        "Arrange 2-3 slices of chashu (pork), half an egg, and other garnishes.",
+        "If used, stand the seaweed vertically against the side of the bowl rather than floating it in the middle."
       ]
     }
   ],
   "notes": [
     {
       "items": [
-        "The broth makes 4 bowls.",
-        "The Ocean's Halo broth mellows the tonkotsu broth. If you use it, start around 3:1 tonkotsu to Ocean's Halo and taste, so the tonkotsu stays the dominant flavor.",
+        "If using more tha one type of broth, start around 3:1 tonkotsu to other broth, so the tonkotsu stays the dominant flavor.",
         "Boxed ramen broth can already contain quite a bit of sodium, and the soy sauce and braising liquid add more.",
         "Shoulder is leaner than belly in some areas, so don't slice it too thin. About 1/4 inch is ideal; slice fatty pieces a little thinner.",
-        "If you have a kitchen torch, you can torch the sliced pork after brushing it with a little braising liquid instead of searing it in the skillet.",
         "You can also add 1/4 cup sake to the chashu braising liquid along with the egg marinade.",
-        "Gaven has always made this with ground ginger and has never used fresh.",
-        "If you're making the ramen right away, skip marinating the eggs and season the halved egg with a little soy sauce. You still need the marinade for the chashu.",
-        "Cooking the noodles in the broth releases starch and can make it cloudy and gummy.",
-        "Optional toppings: corn, bean sprouts, mushrooms (shiitake, enoki, etc.), fish cake (narutomaki)."
+        "The marinated eggs are 'optional', but strongly recommended.",
+        "Cooking the noodles in the broth releases starch and can make it cloudy and gummy."
       ]
     },
     {

@@ -6,11 +6,13 @@
   "ingredients": [
     {
       "title": "Ramen eggs",
-      "items": ["4-6 eggs", "1 cup water"]
-    },
-    {
-      "title": "Egg marinade",
-      "items": ["1/4 cup soy sauce", "1/4 cup water", "2 Tbsp mirin", "1 Tbsp sugar"]
+      "items": [
+        "4-6 boiled eggs, peeled",
+        "1/4 cup soy sauce",
+        "1/4 cup water",
+        "2 Tbsp mirin",
+        "1 Tbsp sugar"
+      ]
     },
     {
       "title": "Chashu",
@@ -40,45 +42,29 @@
       ]
     },
     {
-      "title": "Menma",
+      "title": "Garnish",
       "items": [
         "Sliced bamboo shoots",
         "1/2 cup water",
         "1 Tbsp soy sauce",
         "1 Tbsp mirin",
         "1/2 tsp sesame oil",
-        "Small pinch of sugar"
+        "Small pinch of sugar",
+        "Green onions, chopped",
+        "Ocean's Halo seaweed",
+        "Sesame seeds",
+        "Sesame oil, for drizzling",
+        "Chili oil or chili crisp (optional)"
       ]
     },
     {
       "title": "Noodles",
       "items": ["Ramen noodles, preferably fresh or frozen Japanese ramen noodles"]
-    },
-    {
-      "title": "Assemble",
-      "items": [
-        "2-3 slices chashu per bowl",
-        "1/2 ramen egg per bowl",
-        "Menma",
-        "Green onions, chopped",
-        "Small piece of Ocean's Halo seaweed per bowl",
-        "Sesame seeds",
-        "Sesame oil",
-        "Chili oil or chili crisp (optional)"
-      ]
     }
   ],
   "instructions": [
     {
       "title": "Ramen eggs",
-      "items": [
-        "Put the eggs in the Instant Pot with 1 cup water.",
-        "Pressure cook on High for 5 minutes, then release the pressure immediately.",
-        "Put the eggs into an ice bath for at least 5 minutes, then peel them."
-      ]
-    },
-    {
-      "title": "Egg marinade",
       "items": [
         "Combine the soy sauce, water, mirin and sugar.",
         "Put the peeled eggs in the marinade for at least 4 hours, preferably overnight."
@@ -112,7 +98,7 @@
       ]
     },
     {
-      "title": "Menma",
+      "title": "Garnish",
       "items": [
         "Drain the bamboo shoots and put them in a small pan with the water, soy sauce, mirin, sesame oil and sugar.",
         "Simmer for 5-10 minutes."
@@ -130,7 +116,7 @@
       "items": [
         "Put hot broth into the bowl first.",
         "Add the cooked noodles.",
-        "Arrange the chashu, egg, menma, green onion and seaweed on top. Stand the seaweed vertically against the side of the bowl rather than floating it in the middle.",
+        "Arrange 2-3 slices of chashu, half an egg, the bamboo shoots, green onion and a small piece of seaweed on top. Stand the seaweed vertically against the side of the bowl rather than floating it in the middle.",
         "Add sesame seeds, a few drops of sesame oil, and chili oil or chili crisp if you like heat."
       ]
     }

@@ -1,0 +1,157 @@
+{
+  "id": "instant-pot-tonkotsu-style-ramen",
+  "name": "Instant Pot Tonkotsu-Style Ramen",
+  "course": "Soup",
+  "cookingMethod": "Instant-pot",
+  "ingredients": [
+    {
+      "title": "Ramen eggs",
+      "items": ["4-6 eggs", "1 cup water"]
+    },
+    {
+      "title": "Egg marinade",
+      "items": ["1/4 cup soy sauce", "1/4 cup water", "2 Tbsp mirin", "1 Tbsp sugar"]
+    },
+    {
+      "title": "Chashu",
+      "items": [
+        "1 bone-in pork shoulder picnic roast (about 3-5 lb)",
+        "1-2 Tbsp neutral oil, for searing",
+        "1/2 cup soy sauce",
+        "1/2 cup water",
+        "1/4 cup mirin",
+        "1/4 cup sake (optional, but recommended)",
+        "2-3 Tbsp brown sugar or white sugar",
+        "4 cloves garlic, smashed",
+        "1-2 inch piece ginger, sliced",
+        "3-4 green onions, roughly chopped"
+      ]
+    },
+    {
+      "title": "Broth",
+      "items": [
+        "4 cups Kirkland tonkotsu ramen broth",
+        "1-2 cups Ocean's Halo ramen broth (optional)",
+        "1-2 cloves garlic, finely grated",
+        "1 tsp grated ginger",
+        "Pork braising liquid, to taste",
+        "Soy sauce, only if needed",
+        "Tiny splash of mirin"
+      ]
+    },
+    {
+      "title": "Menma",
+      "items": [
+        "Sliced bamboo shoots",
+        "1/2 cup water",
+        "1 Tbsp soy sauce",
+        "1 Tbsp mirin",
+        "1/2 tsp sesame oil",
+        "Small pinch of sugar"
+      ]
+    },
+    {
+      "title": "Noodles",
+      "items": ["Ramen noodles, preferably fresh or frozen Japanese ramen noodles"]
+    },
+    {
+      "title": "Assemble",
+      "items": [
+        "2-3 slices chashu per bowl",
+        "1/2 ramen egg per bowl",
+        "Menma",
+        "Green onions, chopped",
+        "Small piece of Ocean's Halo seaweed per bowl",
+        "Sesame seeds",
+        "Sesame oil",
+        "Chili oil or chili crisp (optional)"
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "title": "Ramen eggs",
+      "items": [
+        "Put the eggs in the Instant Pot with 1 cup water.",
+        "Pressure cook on High for 5 minutes, then release the pressure immediately.",
+        "Put the eggs into an ice bath for at least 5 minutes, then peel them."
+      ]
+    },
+    {
+      "title": "Egg marinade",
+      "items": [
+        "Combine the soy sauce, water, mirin and sugar.",
+        "Put the peeled eggs in the marinade for at least 4 hours, preferably overnight."
+      ]
+    },
+    {
+      "title": "Chashu",
+      "items": [
+        "Take the roast out of the packaging and pat it very dry.",
+        "If there's an extremely thick layer of skin or fat, you can trim some of it, but don't remove all the fat. You don't need to remove the bone; it adds flavor.",
+        "Cut the roast into 2-3 large pieces around the bone if necessary, so that it fits comfortably in the Instant Pot.",
+        "Set the Instant Pot to Sauté (High) and add about 1 Tbsp neutral oil.",
+        "Brown the pork on as many sides as you reasonably can, about 2-3 minutes per side. Don't worry about cooking it through. Remove the pork temporarily.",
+        "Turn off Sauté. Add the soy sauce, water, mirin, sake, sugar, garlic, ginger and green onions, and scrape the browned bits from the bottom of the pot.",
+        "Put the pork back in. The liquid does not need to cover the pork.",
+        "Pressure cook on High for 60 minutes, then natural release for 20 minutes. Release whatever pressure remains.",
+        "Poke the pork with a fork. You want it very tender, but still sliceable. If it's still tough, pressure cook on High for another 15-20 minutes, then natural release for another 10 minutes.",
+        "Take the pork out (don't shred it) and let it rest for 15-20 minutes.",
+        "Remove the bone and slice the meat into about 1/4-inch slices. If some sections fall apart, those pieces can go into the ramen too.",
+        "Heat a dry skillet over medium-high heat. Brown several slices at a time for 30-60 seconds per side, until the edges caramelize. You can brush them with a little strained braising liquid before searing.",
+        "Strain the garlic, ginger and green onion out of the braising liquid and save it. It's very salty and concentrated, so don't use it as the broth."
+      ]
+    },
+    {
+      "title": "Broth",
+      "items": [
+        "Heat the tonkotsu broth (and the Ocean's Halo broth, if using) in a saucepan with the garlic, ginger and mirin.",
+        "Simmer gently for about 10 minutes.",
+        "Add braising liquid to taste, or leave it out and let each person add their own at the table.",
+        "Taste it before adding any soy sauce. You want it rich, salty, savory and porky, but not overwhelmingly salty."
+      ]
+    },
+    {
+      "title": "Menma",
+      "items": [
+        "Drain the bamboo shoots and put them in a small pan with the water, soy sauce, mirin, sesame oil and sugar.",
+        "Simmer for 5-10 minutes."
+      ]
+    },
+    {
+      "title": "Noodles",
+      "items": [
+        "Boil the noodles separately according to the package directions; don't cook them in the broth. Fresh ramen noodles may only take 1-2 minutes.",
+        "Drain them very well."
+      ]
+    },
+    {
+      "title": "Assemble",
+      "items": [
+        "Put hot broth into the bowl first.",
+        "Add the cooked noodles.",
+        "Arrange the chashu, egg, menma, green onion and seaweed on top. Stand the seaweed vertically against the side of the bowl rather than floating it in the middle.",
+        "Add sesame seeds, a few drops of sesame oil, and chili oil or chili crisp if you like heat."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "items": [
+        "The broth makes 4 bowls.",
+        "The Ocean's Halo broth mellows the tonkotsu broth. If you use it, start around 3:1 tonkotsu to Ocean's Halo and taste, so the tonkotsu stays the dominant flavor.",
+        "Boxed ramen broth can already contain quite a bit of sodium, and the soy sauce and braising liquid add more.",
+        "Shoulder is leaner than belly in some areas, so don't slice it too thin. About 1/4 inch is ideal; slice fatty pieces a little thinner.",
+        "If you have a kitchen torch, you can torch the sliced pork after brushing it with a little braising liquid instead of searing it in the skillet.",
+        "If you're making the ramen right away, skip the marinade and season the halved egg with a little soy sauce.",
+        "Cooking the noodles in the broth releases starch and can make it cloudy and gummy.",
+        "With 1-1 1/2 lb pork belly strips instead of the shoulder: use 2 Tbsp sugar, sear 2-3 minutes per side starting fat-side down, pressure cook on High for 30 minutes with a 15-minute natural release, and rest 10-15 minutes. Don't use the 60-minute shoulder time.",
+        "Optional toppings: corn, bean sprouts, mushrooms (shiitake, enoki, etc.), fish cake (narutomaki)."
+      ]
+    },
+    {
+      "items": ["Source: ChatGPT"]
+    }
+  ],
+  "contributor": "Gaven"
+}

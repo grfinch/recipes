@@ -1,0 +1,140 @@
+{
+  "id": "instant-pot-tonkotsu-style-ramen",
+  "name": "Instant Pot Tonkotsu-Style Ramen",
+  "course": "Soup",
+  "cookingMethod": "Instant-pot",
+  "ingredients": [
+    {
+      "title": "Ramen eggs",
+      "items": [
+        "4-6 boiled eggs, peeled",
+        "1/2 cup soy sauce",
+        "1/2 cup water",
+        "1/4 cup mirin",
+        "2 Tbsp brown sugar or white sugar"
+      ]
+    },
+    {
+      "title": "Chashu",
+      "items": [
+        "1 bone-in pork shoulder picnic roast (about 3-5 lb)",
+        "1-2 Tbsp neutral oil, for searing",
+        "Egg marinade, saved from the ramen eggs",
+        "4 cloves garlic, smashed",
+        "1-2 inch piece ginger, sliced (or 1/4-1/2 tsp ground ginger)",
+        "3-4 green onions, roughly chopped"
+      ]
+    },
+    {
+      "title": "Broth",
+      "items": [
+        "1 box Kirkland tonkotsu ramen broth",
+        "1-2 cups of another type of ramen broth (optional, mellows out the tonkotsu flavor)",
+        "1-2 cloves garlic, finely grated",
+        "1 tsp grated ginger (or 1/8 tsp ground ginger)",
+        "Pork braising liquid, to taste",
+        "Soy sauce, only if needed",
+        "Tiny splash of mirin"
+      ]
+    },
+    {
+      "title": "Garnish (all optional)",
+      "items": [
+        "pork braising liquid",
+        "corn",
+        "fresh bean sprouts",
+        "Green onions, chopped",
+        "Sesame seeds",
+        "Sesame oil, for drizzling",
+        "Chili oil, sriracha, or some other form of spice",
+        "Nori (seaweed)",
+        "Sliced bamboo shoots",
+        "fish cake (narutomaki)",
+        "mushrooms (shiitake, enoki, etc.)"
+      ]
+    },
+    {
+      "title": "Noodles",
+      "items": ["Ramen noodles, preferably fresh or frozen Japanese ramen noodles"]
+    }
+  ],
+  "instructions": [
+    {
+      "title": "Ramen eggs",
+      "items": [
+        "Combine the soy sauce, water, mirin and sugar.",
+        "Put the peeled eggs in the marinade in the fridge for at least 4 hours, preferably overnight."
+      ]
+    },
+    {
+      "title": "Chashu",
+      "items": [
+        "Take the roast out of the packaging and pat it very dry.",
+        "If there's an extremely thick layer of skin or fat, you can trim some of it, but don't remove all the fat. You don't need to remove the bone; it adds flavor.",
+        "Cut the roast into 2-3 large pieces around the bone if necessary, so that it fits comfortably in the Instant Pot.",
+        "Set the Instant Pot to Sauté (High) and add about 1 Tbsp neutral oil.",
+        "Brown the pork on as many sides as you reasonably can, about 2-3 minutes per side. Don't worry about cooking it through. Remove the pork temporarily.",
+        "Turn off Sauté. Take the eggs out of the marinade and put them back in the fridge. Add the egg marinade, garlic, ginger and green onions to the pot, and scrape the browned bits from the bottom of the pot.",
+        "Put the pork back in. The liquid does not need to cover the pork.",
+        "Pressure cook on High for 60 minutes, then natural release for 20 minutes. Release whatever pressure remains.",
+        "Poke the pork with a fork. You want it very tender, but still sliceable. If it's still tough, pressure cook on High for another 15-20 minutes, then natural release for another 10 minutes.",
+        "Take the pork out (don't shred it) and let it rest for 15-20 minutes.",
+        "Remove the bone and slice the meat into about 1/4-inch slices.",
+        "*Save the braising liquid!* It's very salty and concentrated, and makes a great garnish for the broth.",
+        "OPTIONAL: Heat a dry skillet over medium-high heat. Brown several slices at a time for 30-60 seconds per side, until the edges caramelize. You can brush them with a little strained braising liquid before searing."
+      ]
+    },
+    {
+      "title": "Broth",
+      "items": [
+        "Heat the ramen broth(s) in a saucepan with the garlic, ginger and mirin.",
+        "Simmer gently for about 10 minutes.",
+        "Add braising liquid to taste, or leave it out and let each person add their own at the table.",
+        "Taste it before adding any soy sauce. You want it rich, salty, savory and porky, but not overwhelmingly salty."
+      ]
+    },
+    {
+      "title": "Noodles",
+      "items": [
+        "Boil the noodles separately according to the package directions; don't cook them in the broth! Fresh ramen noodles may only take 1-2 minutes.",
+        "Drain them very well."
+      ]
+    },
+    {
+      "title": "Assemble",
+      "items": [
+        "Put hot broth into the bowl first.",
+        "Add the cooked noodles.",
+        "Arrange 2-3 slices of chashu (pork), half an egg, and other garnishes.",
+        "If used, stand the seaweed vertically against the side of the bowl rather than floating it in the middle."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "items": [
+        "If using more tha one type of broth, start around 3:1 tonkotsu to other broth, so the tonkotsu stays the dominant flavor.",
+        "Boxed ramen broth can already contain quite a bit of sodium, and the soy sauce and braising liquid add more.",
+        "Shoulder is leaner than belly in some areas, so don't slice it too thin. About 1/4 inch is ideal; slice fatty pieces a little thinner.",
+        "You can also add 1/4 cup sake to the chashu braising liquid along with the egg marinade.",
+        "The marinated eggs are 'optional', but strongly recommended.",
+        "Cooking the noodles in the broth releases starch and can make it cloudy and gummy."
+      ]
+    },
+    {
+      "title": "Pork belly instead of the roast",
+      "items": [
+        "Pork belly works in place of the shoulder roast. It is the traditional cut for chashu: fattier and richer, while the shoulder is meatier and less fatty.",
+        "Use 1-1 1/2 lb pork belly strips instead of the roast, with the same egg marinade, garlic, ginger and green onions.",
+        "Pat it dry, and cut very long strips into pieces that fit comfortably in the Instant Pot.",
+        "Sear it 2-3 minutes per side, starting fat-side down.",
+        "Pressure cook on High for only 30 minutes, then natural release for 15 minutes. Belly needs much less time than the shoulder, so don't use the 60-minute shoulder time.",
+        "Rest it 10-15 minutes, then cut it into thin 1/4-inch slices. If your strips are already thin, cut them into bite-sized pieces."
+      ]
+    },
+    {
+      "items": ["Source: ChatGPT"]
+    }
+  ],
+  "contributor": "Gaven"
+}

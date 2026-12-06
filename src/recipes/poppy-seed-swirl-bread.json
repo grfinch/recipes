@@ -1,0 +1,81 @@
+{
+  "id": "poppy-seed-swirl-bread",
+  "name": "Poppy Seed Swirl Bread",
+  "course": "Bread",
+  "cookingMethod": "Oven",
+  "ingredients": [
+    {
+      "title": "Dough",
+      "items": [
+        "1 packet yeast",
+        "1/4 cup lukewarm water",
+        "1 Tbsp butter",
+        "1 Tbsp shortening",
+        "2 Tbsp sugar",
+        "2 tsp salt",
+        "1 cup scalded milk",
+        "1 cup boiling water",
+        "5 to 5 1/2 cups flour",
+        "Poppy Seed Filling*",
+        "Melted butter",
+        "Poppy seeds (optional)"
+      ]
+    },
+    {
+      "title": "Poppy Seed Filling*",
+      "items": [
+        "4 Tbsp poppy seeds",
+        "2 Tbsp honey",
+        "2 tsp sugar",
+        "1/8 tsp salt",
+        "1 tsp lemon",
+        "1 egg, lightly beaten"
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "title": "Dough",
+      "items": [
+        "Dissolve yeast in lukewarm water.",
+        "Combine 1 Tbsp butter, shortening, sugar, salt, milk and water in large mixing bowl. Cool to lukewarm. Add dissolved yeast.",
+        "Add 3 cups flour and combine thoroughly. Beat at high speed with electric mixer at least 3 minutes.",
+        "Dough Hook Method: Put mixture on dough hook and add 1 cup flour. Mix until blended. Add next cup of flour or more if needed and mix until blended. Knead with dough hook until dough comes free from bowl and is no longer sticky. Place on lightly floured board and knead few strokes by hand; dough will be smooth and elastic.",
+        "Hand method: Add 2 cups flour and mix thoroughly. Turn dough onto floured board and knead until dough is smooth and elastic."
+      ]
+    },
+    {
+      "title": "Shape and bake",
+      "items": [
+        "Place dough in greased bowl, turn once, cover and let rise until doubled in bulk.",
+        "Knead again, then let rest 5 minutes. Cut dough in 1/2.",
+        "Roll 1 piece of dough on lightly floured board until about 2 inches thick. Spread 1/2 filling over surface; roll up dough starting on short side. Place in well-greased 9x5-inch bread pan.",
+        "Roll second piece of dough, fill and roll and place in second bread pan. Let rise until doubled.",
+        "Preheat oven to 400°F. Bake 45 to 50 minutes.",
+        "Brush with melted butter before removing from pans and if desired, sprinkle with few poppy seeds. Turn onto racks and cool."
+      ]
+    },
+    {
+      "title": "Poppy Seed Filling*",
+      "items": [
+        "In saucepan, combine poppy seeds, honey, sugar and salt. Stir constantly and cook over low heat until hot, about 5 minutes.",
+        "Add lemon juice. Add a little hot mixture to beaten egg, continuing to beat egg while adding. Add egg mixture to tox mixture. Place over low heat and cook, stirring constantly, until thick. Cool thoroughly before using."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "items": [
+        "Makes a very soft white bread that tastes like a sweet storebought white sandwich bread.",
+        "Makes 2 loaves",
+        "*Poppy Seed Filling makes roughly 1/2 cup."
+      ]
+    },
+    {
+      "items": [
+        "Source: Bon Appetit Favorite Restaurant Recipes, Heritage House in Little River California"
+      ]
+    }
+  ],
+  "contributor": "Skyler"
+}
